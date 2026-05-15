@@ -1,0 +1,29 @@
+*{
+    margin:0;
+    padding:0;
+}
+main{
+    height: 100vh;
+    width: 100vw;
+}
+
+.navbar{
+    position: relative;
+    height:50px;
+    width: 100%;
+    border:1px solid;
+    padding:10px;
+
+}
+.navbar img{
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+}
+.nav-link{
+    text-decoration: none;
+    color:inherit;
+    display:flex;
+    align-items: center;
+    gap:10px;
+}
